@@ -3,14 +3,15 @@
   "name": "DevPlain",
   "version": "1.0.0",
   "description": "Converting Offical Docs for Begginers",
-  "actions": {
+  "action": {
     "default_popup": "popup.html"
   },
-  "content_scripts": [
-    {
-      "matches": ["https://developer.mozilla.org/*"],
-      "js": ["content.js"],
-      "css": ["content.css"]
-    }
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
   ]
 }
